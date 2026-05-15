@@ -1,1 +1,1 @@
-# VGA_display
+# VGA_display_interface_via_FPGA
